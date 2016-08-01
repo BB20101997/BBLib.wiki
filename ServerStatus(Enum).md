@@ -1,4 +1,5 @@
 An Enum to represent the status of the Server posible stats:
+
 1. UNKNOWN - the state of the Server is not known <- how cut have thought
 1. NOT_STARTED - the server is preparing to start
 1. STARTING - the server is starting <- obvious
