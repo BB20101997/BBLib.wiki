@@ -1,0 +1,1 @@
+Just a simple enum to quickly detect the if the code is run on client or server side.
